@@ -161,6 +161,7 @@ export const caseStudySchema = z.object({
 export const demoSchema = z.object({
   title: nonEmpty,
   disclaimer: nonEmpty,
+  stages: z.object({ embed: nonEmpty, retrieve: nonEmpty, agent: nonEmpty, llm: nonEmpty }),
   questions: z
     .array(
       z.object({

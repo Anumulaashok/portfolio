@@ -1,0 +1,496 @@
+/* Minimal: system fonts, one column, no framework. Colour tokens are injected as CSS variables. */
+:root[data-template="minimal"] {
+  --m-font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --m-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  -webkit-text-size-adjust: 100%;
+}
+
+[data-template="minimal"] *,
+[data-template="minimal"] *::before,
+[data-template="minimal"] *::after {
+  box-sizing: border-box;
+}
+
+[data-template="minimal"] body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 var(--m-font);
+  -webkit-font-smoothing: antialiased;
+}
+
+[data-template="minimal"] :where(h1, h2, h3, h4, p, ul, ol, dl, dd, figure) {
+  margin: 0;
+}
+
+[data-template="minimal"] :where(h1, h2, h3, h4) {
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+[data-template="minimal"] a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+[data-template="minimal"] :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.m-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px 64px;
+}
+
+.m-skip {
+  position: absolute;
+  left: -9999px;
+}
+
+.m-skip:focus {
+  left: 16px;
+  top: 12px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  padding: 8px 14px;
+  z-index: 100;
+}
+
+.m-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 20px 0;
+  font-size: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.m-bar ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.m-bar a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.m-bar a:hover {
+  color: var(--accent);
+}
+
+.m-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.m-btn {
+  font: inherit;
+  font-size: 13px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.m-btn:hover {
+  border-color: var(--accent);
+}
+
+.m-btn-primary {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 8px 16px;
+}
+
+.m-hero {
+  padding: 48px 0 32px;
+}
+
+.m-hero h1 {
+  font-size: clamp(34px, 6vw, 48px);
+  letter-spacing: -0.02em;
+}
+
+.m-headline {
+  margin-top: 8px;
+  font-size: 19px;
+  font-weight: 650;
+}
+
+.m-intro {
+  margin-top: 16px;
+  color: var(--muted);
+}
+
+.m-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 16px;
+  padding: 0;
+  list-style: none;
+  font-size: 15px;
+}
+
+.m-section {
+  padding: 32px 0;
+  border-top: 1px solid var(--line);
+}
+
+.m-section > h2 {
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.m-proof {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 640px) {
+  .m-proof {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.m-proof strong {
+  display: block;
+  font-size: 26px;
+  font-weight: 650;
+  line-height: 1.1;
+}
+
+.m-proof span {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.m-entries {
+  display: grid;
+  gap: 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.m-entry-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 16px;
+  align-items: baseline;
+}
+
+.m-entry-head h3 {
+  font-size: 18px;
+}
+
+.m-meta {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.m-entry p,
+.m-entry ul {
+  margin-top: 6px;
+}
+
+.m-entry ul {
+  padding-left: 20px;
+}
+
+.m-entry li + li {
+  margin-top: 4px;
+}
+
+.m-stack {
+  font-family: var(--m-mono);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.m-details {
+  margin-top: 6px;
+}
+
+.m-details summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-size: 15px;
+}
+
+.m-skills {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+
+@media (min-width: 640px) {
+  .m-skills {
+    grid-template-columns: 170px minmax(0, 1fr);
+  }
+}
+
+.m-skills dt {
+  font-weight: 650;
+}
+
+.m-prose p + p {
+  margin-top: 12px;
+}
+
+.m-form {
+  display: grid;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.m-form label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.m-form input,
+.m-form textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+.m-form [aria-invalid="true"] {
+  border-color: var(--accent);
+}
+
+.m-error {
+  font-size: 14px;
+  color: var(--accent);
+  margin-top: 4px;
+}
+
+.m-alert {
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.m-optional {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.m-footer {
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.m-footer strong {
+  display: block;
+  font-size: 22px;
+  color: var(--ink);
+}
+
+.m-diagram {
+  margin-top: 12px;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px;
+  background: var(--surface);
+}
+
+.m-diagram svg {
+  min-width: 520px;
+  width: 100%;
+}
+
+.m-palette {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 14vh 16px 0;
+  background: color-mix(in srgb, var(--bg) 70%, transparent);
+}
+
+.m-palette-box {
+  width: 100%;
+  max-width: 520px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.m-palette input {
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 14px 16px;
+  outline: none;
+}
+
+.m-palette ul {
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  max-height: 50vh;
+  overflow-y: auto;
+}
+
+.m-palette [role="option"] {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.m-palette [aria-selected="true"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.m-palette .m-group {
+  font-size: 12px;
+  color: var(--muted);
+  padding: 8px 10px 2px;
+}
+
+.m-toast {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 24px;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 60;
+}
+
+.m-toast p {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 14px;
+}
+
+.m-print-only {
+  display: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Print: a clean 1–2 page resume. */
+@media print {
+  @page {
+    margin: 14mm 16mm;
+  }
+  [data-template="minimal"] body {
+    background: #fff;
+    color: #000;
+    font-size: 10pt;
+    line-height: 1.4;
+  }
+  [data-template="minimal"] a {
+    color: #000;
+    text-decoration: none;
+  }
+  .m-bar,
+  .m-screen-only,
+  .m-form,
+  .m-details,
+  .m-toast,
+  .m-palette,
+  .m-skip,
+  .m-footer,
+  #proof,
+  #work .m-diagram {
+    display: none !important;
+  }
+  .m-print-only {
+    display: block;
+  }
+  .m-page {
+    max-width: none;
+    padding: 0;
+  }
+  .m-hero {
+    padding: 0 0 8pt;
+  }
+  .m-hero h1 {
+    font-size: 20pt;
+  }
+  .m-headline {
+    font-size: 11pt;
+  }
+  .m-intro,
+  .m-meta,
+  .m-stack,
+  .m-section > h2 {
+    color: #333;
+  }
+  .m-section {
+    padding: 8pt 0;
+    border-color: #ccc;
+  }
+  .m-section > h2 {
+    margin-bottom: 6pt;
+  }
+  .m-entries {
+    gap: 8pt;
+  }
+  .m-entry {
+    break-inside: avoid;
+  }
+  .m-links li[data-print-href]::after {
+    content: " " attr(data-print-href);
+  }
+}

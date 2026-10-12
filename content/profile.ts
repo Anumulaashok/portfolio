@@ -329,6 +329,7 @@ export const profile = parseProfile({
   demo: {
     title: "How my analytics agent worked",
     disclaimer: "A pre-scripted replay of the pipeline shape. No live model calls; chart values are illustrative sample data, not customer data.",
+    stages: { embed: "Embeddings", retrieve: "Pinecone", agent: "LangChain agent", llm: "LLM · SSE stream" },
     questions: [
       {
         question: "Which ad channel drove the most leads last month?",
