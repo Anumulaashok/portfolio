@@ -1,11 +1,9 @@
 import type { MetadataRoute } from "next";
-import { siteUrl } from "@/content/profile";
+import { content } from "@/core/site";
+import { robotsFile } from "@/core/seo";
 
 export const dynamic = "force-static";
 
 export default function robots(): MetadataRoute.Robots {
-  return {
-    rules: { userAgent: "*", allow: "/", disallow: "/__forms.html" },
-    sitemap: `${siteUrl}/sitemap.xml`,
-  };
+  return robotsFile(content);
 }

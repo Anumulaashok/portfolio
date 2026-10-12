@@ -1,21 +1,23 @@
-import { HeroSection } from "@/components/sections/HeroSection";
-import { ProofStrip } from "@/components/sections/ProofStrip";
-import { SelectedWorkSection } from "@/components/sections/SelectedWorkSection";
-import { ExperienceSection } from "@/components/sections/ExperienceSection";
-import { SkillsSection } from "@/components/sections/SkillsSection";
-import { AboutSection } from "@/components/sections/AboutSection";
-import { ContactSection } from "@/components/sections/ContactSection";
+import { config, content } from "@/core/site";
+import { loadTemplate } from "@/core/template/active";
+import type { SectionId } from "@/core/config";
+import type { TemplateModule } from "@/templates/_contract";
 
-export default function Home() {
-  return (
-    <>
-      <HeroSection />
-      <ProofStrip />
-      <SelectedWorkSection />
-      <ExperienceSection />
-      <SkillsSection />
-      <AboutSection />
-      <ContactSection />
-    </>
-  );
+const SECTION_COMPONENTS = {
+  hero: "Hero",
+  proof: "Proof",
+  work: "Work",
+  experience: "Experience",
+  skills: "Skills",
+  education: "Education",
+  about: "About",
+  contact: "Contact",
+} as const satisfies Record<SectionId, keyof TemplateModule>;
+
+export default async function Home() {
+  const T = await loadTemplate();
+  return config.sections.map((id) => {
+    const Section = T[SECTION_COMPONENTS[id]];
+    return <Section key={id} content={content} config={config} />;
+  });
 }
