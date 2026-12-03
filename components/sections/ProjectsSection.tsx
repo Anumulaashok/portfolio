@@ -8,6 +8,15 @@ import { sectionViewport } from "@/lib/viewport";
 const projects = [
   {
     number: "01",
+    title: "CareDesk: Hospital OS SaaS",
+    description:
+      "Solo-built multi-tenant SaaS for private hospitals: OP token queue, family-linked patient records, billing with Razorpay, Cashfree, Stripe and UPI, lab workflow with a live waiting-room screen, and Telugu/English WhatsApp alerts. Every hospital gets its own booking website on its own domain that feeds reception's queue live.",
+    tags: ["Next.js", "TypeScript", "Supabase", "PostgreSQL RLS", "Multi-tenant"],
+    gradient: "from-sky-600/40 via-teal-900/30 to-transparent",
+    liveUrl: "https://smartaischools.com",
+  },
+  {
+    number: "02",
     title: "People’s Youth Management System",
     description:
       "Solo-developed and delivered a youth organization management app for real client operations, including admin/member dashboards, payment and loan tracking, charity records, PDF receipts, and reports.",
@@ -18,7 +27,7 @@ const projects = [
     repoUrl: "https://github.com/Anumulaashok/youth-managment",
   },
   {
-    number: "02",
+    number: "03",
     title: "AI Agent Platform",
     description:
       "Multi-agent orchestration platform with LangChain, enabling autonomous task execution, tool use, and conversational workflows at scale.",
@@ -26,7 +35,7 @@ const projects = [
     gradient: "from-violet-600/40 via-purple-900/30 to-transparent",
   },
   {
-    number: "03",
+    number: "04",
     title: "Analytics Engine",
     description:
       "Real-time analytics pipeline processing high-volume event streams with custom dashboards and actionable business intelligence.",
@@ -34,7 +43,7 @@ const projects = [
     gradient: "from-cyan-600/40 via-blue-900/30 to-transparent",
   },
   {
-    number: "04",
+    number: "05",
     title: "Workflow Builder",
     description:
       "Visual workflow automation tool allowing teams to design, deploy, and monitor complex business processes without code.",
@@ -42,7 +51,7 @@ const projects = [
     gradient: "from-fuchsia-600/40 via-violet-900/30 to-transparent",
   },
   {
-    number: "05",
+    number: "06",
     title: "Stock Market AI Assistant",
     description:
       "AI-powered financial assistant using RAG and market data APIs to deliver personalized insights and portfolio analysis.",
