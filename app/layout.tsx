@@ -3,7 +3,7 @@ import "./globals.css";
 import { PortfolioShell } from "@/components/PortfolioShell";
 import Script from "next/script";
 
-const siteUrl = "https://anumulaashok.dev";
+const siteUrl = "https://anumulaashokportfolio.netlify.app";
 
 export const metadata: Metadata = {
   title: "Ashok Anumula | Backend & AI Agent Engineer",
