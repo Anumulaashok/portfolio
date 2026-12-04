@@ -51,6 +51,45 @@ const projects: Project[] = [
   },
   {
     number: "02",
+    title: "PropPilot: Buyer-Intent CRM for Real-Estate Agents",
+    description:
+      "Solo-built SaaS for real-estate agents in India. Agents share one property link on WhatsApp; buyers explore photos, 360° room tours and floor plans and ask an AI assistant questions, while PropPilot scores each buyer Hot, Warm or Cold from what they actually did, explains why, and drafts the next WhatsApp message for the agent to approve. Includes site-visit booking with reminders, a credit wallet with Razorpay, Gemini-powered RAG over property details, Google sign-in (OAuth 2 + PKCE), transactional email with Resend, privacy-first buyer tracking with one-tap data deletion, and an admin console. Deployed with Docker on my VPS behind Caddy through GitHub Actions.",
+    tags: [
+      "FastAPI",
+      "Python",
+      "SQLAlchemy",
+      "Alembic",
+      "PostgreSQL",
+      "pgvector",
+      "Redis",
+      "Celery",
+      "Next.js",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "Gemini AI",
+      "RAG",
+      "Google OAuth",
+      "Razorpay",
+      "Resend",
+      "Cloudinary",
+      "Supabase",
+      "Pytest",
+      "Vitest",
+      "Playwright",
+      "Docker",
+      "Caddy",
+      "GitHub Actions",
+      "VPS",
+    ],
+    gradient: "from-emerald-600/40 via-teal-950/30 to-transparent",
+    image: { src: "/projects/proppilot.jpg", alt: "PropPilot home page with a buyer turning Hot and the suggested next step" },
+    liveUrl: "https://proppilot.smartaischools.com",
+    repoLabel: "Create a free account",
+    repoUrl: "https://proppilot.smartaischools.com/signup",
+  },
+  {
+    number: "03",
     title: "People’s Youth Management System",
     description:
       "Solo-developed and delivered a youth organization management app for real client operations, including admin/member dashboards, payment and loan tracking, charity records, PDF receipts, and reports.",
@@ -62,7 +101,7 @@ const projects: Project[] = [
     repoUrl: "https://github.com/Anumulaashok/youth-managment",
   },
   {
-    number: "03",
+    number: "04",
     title: "Chenda Vasool: Digital Collection & Account Book",
     description:
       "Independently built and shipped a collection and account-book platform for community organizations. Field collectors record cash and UPI QR collections on a Flutter Android app, treasurers get a live web dashboard with expenses, a shared logbook and CSV/PDF reports, and every payment gets a numbered PDF receipt. Multi-org data model with owner, admin, collector and accountant roles. Live with real organizations.",
@@ -74,7 +113,7 @@ const projects: Project[] = [
     repoUrl: "https://play.google.com/apps/testing/com.chendavasool.chenda_vasool",
   },
   {
-    number: "04",
+    number: "05",
     title: "AI Agent Platform",
     description:
       "Multi-agent orchestration platform with LangChain, enabling autonomous task execution, tool use, and conversational workflows at scale.",
@@ -82,7 +121,7 @@ const projects: Project[] = [
     gradient: "from-violet-600/40 via-purple-900/30 to-transparent",
   },
   {
-    number: "05",
+    number: "06",
     title: "Analytics Engine",
     description:
       "Real-time analytics pipeline processing high-volume event streams with custom dashboards and actionable business intelligence.",
@@ -90,7 +129,7 @@ const projects: Project[] = [
     gradient: "from-cyan-600/40 via-blue-900/30 to-transparent",
   },
   {
-    number: "06",
+    number: "07",
     title: "Workflow Builder",
     description:
       "Visual workflow automation tool allowing teams to design, deploy, and monitor complex business processes without code.",
@@ -98,7 +137,7 @@ const projects: Project[] = [
     gradient: "from-fuchsia-600/40 via-violet-900/30 to-transparent",
   },
   {
-    number: "07",
+    number: "08",
     title: "Stock Market AI Assistant",
     description:
       "AI-powered financial assistant using RAG and market data APIs to deliver personalized insights and portfolio analysis.",
