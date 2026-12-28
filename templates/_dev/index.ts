@@ -26,7 +26,11 @@ const withSync = (template: TemplateModule): TemplateModule => ({
 const devTemplate = {
   resolve: async () => {
     const fallback = resolveTemplate(process.env.SITE_TEMPLATE, siteConfig.template);
-    const chosen = (await cookies()).get("site-template")?.value;
+    // cookies() throws outside a request scope (e.g. generateStaticParams).
+    let chosen: string | undefined;
+    try {
+      chosen = (await cookies()).get("site-template")?.value;
+    } catch {}
     const name = chosen && chosen in templates ? (chosen as TemplateName) : fallback;
     return withSync(templates[name]);
   },

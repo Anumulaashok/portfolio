@@ -4,7 +4,9 @@ export const dynamic = "force-static";
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  return Object.keys((await loadTemplate()).assets).map((asset) => ({ asset }));
+  const names = Object.keys((await loadTemplate()).assets);
+  // output: "export" rejects an empty list; the placeholder renders the 404 below.
+  return (names.length ? names : ["_"]).map((asset) => ({ asset }));
 }
 
 export async function GET(_: Request, { params }: { params: Promise<{ asset: string }> }) {

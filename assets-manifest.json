@@ -1,0 +1,1241 @@
+[
+  {
+    "path": "app/favicon.ico",
+    "type": "icon",
+    "width": 256,
+    "height": 256,
+    "sizeKB": 25.3,
+    "status": "current",
+    "addedIn": "a4a0f60",
+    "removedIn": null,
+    "usedIn": [
+      "Next.js app-router file convention (served at /favicon.ico; no code reference)"
+    ],
+    "recoverCommand": null,
+    "note": "Default create-next-app/Vercel triangle icon, not a personal mark."
+  },
+  {
+    "path": "components/A.logo.png",
+    "type": "image",
+    "width": 330,
+    "height": 330,
+    "sizeKB": 14.8,
+    "status": "deleted",
+    "addedIn": "e9988b1",
+    "removedIn": "823b8f7",
+    "usedIn": [
+      "index.html @4a67949",
+      "index.html @e9988b1"
+    ],
+    "recoverCommand": "git show 823b8f7^:\"components/A.logo.png\" > \"restored-A.logo.png\""
+  },
+  {
+    "path": "components/ANUMULA_ASHOK_Resume.pdf",
+    "type": "document",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": 105.8,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "823b8f7",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949",
+      "index.html @9f9b690"
+    ],
+    "recoverCommand": "git show 823b8f7^:\"components/ANUMULA_ASHOK_Resume.pdf\" > \"restored-ANUMULA_ASHOK_Resume.pdf\"",
+    "note": "PDF: pixel dimensions not applicable."
+  },
+  {
+    "path": "components/Aa.logo.png",
+    "type": "image",
+    "width": 225,
+    "height": 225,
+    "sizeKB": 13.8,
+    "status": "deleted",
+    "addedIn": "e9988b1",
+    "removedIn": "823b8f7",
+    "usedIn": [
+      "no reference found in tracked text files at 823b8f7^, e9988b1, 4a67949"
+    ],
+    "recoverCommand": "git show 823b8f7^:\"components/Aa.logo.png\" > \"restored-Aa.logo.png\""
+  },
+  {
+    "path": "components/Ashok-head.png",
+    "type": "image",
+    "width": 230,
+    "height": 54,
+    "sizeKB": 4.8,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "823b8f7",
+    "usedIn": [
+      "no reference found in tracked text files at 823b8f7^, 38534ae, 4a67949"
+    ],
+    "recoverCommand": "git show 823b8f7^:\"components/Ashok-head.png\" > \"restored-Ashok-head.png\""
+  },
+  {
+    "path": "components/Ashok.jpg",
+    "type": "image",
+    "width": 1080,
+    "height": 1080,
+    "sizeKB": 388.6,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949",
+      "index.html @99352b3"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/Ashok.jpg\" > \"restored-Ashok.jpg\""
+  },
+  {
+    "path": "components/IMG_20220421_152706.jpg",
+    "type": "image",
+    "width": 1504,
+    "height": 2982,
+    "sizeKB": 1157.8,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "no reference found in tracked text files at a4a0f60^, 38534ae, 4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/IMG_20220421_152706.jpg\" > \"restored-IMG_20220421_152706.jpg\""
+  },
+  {
+    "path": "components/Study.png",
+    "type": "image",
+    "width": 860,
+    "height": 900,
+    "sizeKB": 30.8,
+    "status": "deleted",
+    "addedIn": "eaaa861",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @4a67949",
+      "index.html @eaaa861"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/Study.png\" > \"restored-Study.png\""
+  },
+  {
+    "path": "components/cell phone.png",
+    "type": "image",
+    "width": 125,
+    "height": 125,
+    "sizeKB": 1.8,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/cell phone.png\" > \"restored-cell phone.png\""
+  },
+  {
+    "path": "components/css logo.png",
+    "type": "image",
+    "width": 860,
+    "height": 1031,
+    "sizeKB": 20.0,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/css logo.png\" > \"restored-css logo.png\""
+  },
+  {
+    "path": "components/discussion.logo.jpg",
+    "type": "image",
+    "width": 2000,
+    "height": 2000,
+    "sizeKB": 219.5,
+    "status": "deleted",
+    "addedIn": "e9988b1",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @4a67949",
+      "index.html @e9988b1"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/discussion.logo.jpg\" > \"restored-discussion.logo.jpg\""
+  },
+  {
+    "path": "components/github logo.png",
+    "type": "image",
+    "width": 224,
+    "height": 224,
+    "sizeKB": 2.8,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/github logo.png\" > \"restored-github logo.png\""
+  },
+  {
+    "path": "components/gmail.png",
+    "type": "image",
+    "width": 225,
+    "height": 225,
+    "sizeKB": 2.6,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/gmail.png\" > \"restored-gmail.png\""
+  },
+  {
+    "path": "components/headphonezone1.png",
+    "type": "image",
+    "width": 1920,
+    "height": 905,
+    "sizeKB": 1183.7,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/headphonezone1.png\" > \"restored-headphonezone1.png\""
+  },
+  {
+    "path": "components/headphonezone2.png",
+    "type": "image",
+    "width": 1920,
+    "height": 897,
+    "sizeKB": 241.0,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/headphonezone2.png\" > \"restored-headphonezone2.png\""
+  },
+  {
+    "path": "components/headphonezone3.png",
+    "type": "image",
+    "width": 1920,
+    "height": 869,
+    "sizeKB": 680.5,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/headphonezone3.png\" > \"restored-headphonezone3.png\""
+  },
+  {
+    "path": "components/headphonezone4.png",
+    "type": "image",
+    "width": 1920,
+    "height": 904,
+    "sizeKB": 605.7,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/headphonezone4.png\" > \"restored-headphonezone4.png\""
+  },
+  {
+    "path": "components/headphonezone5.png",
+    "type": "image",
+    "width": 1920,
+    "height": 874,
+    "sizeKB": 438.8,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/headphonezone5.png\" > \"restored-headphonezone5.png\""
+  },
+  {
+    "path": "components/hibernate_logo.gif",
+    "type": "image",
+    "width": 256,
+    "height": 256,
+    "sizeKB": 3.6,
+    "status": "deleted",
+    "addedIn": "99352b3",
+    "removedIn": "d2c029f",
+    "usedIn": [
+      "index.html @4a67949",
+      "index.html @99352b3"
+    ],
+    "recoverCommand": "git show d2c029f^:\"components/hibernate_logo.gif\" > \"restored-hibernate_logo.gif\""
+  },
+  {
+    "path": "components/html.png",
+    "type": "image",
+    "width": 512,
+    "height": 512,
+    "sizeKB": 13.4,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/html.png\" > \"restored-html.png\""
+  },
+  {
+    "path": "components/instagram.png",
+    "type": "image",
+    "width": 225,
+    "height": 225,
+    "sizeKB": 3.5,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/instagram.png\" > \"restored-instagram.png\""
+  },
+  {
+    "path": "components/java.png",
+    "type": "image",
+    "width": 225,
+    "height": 225,
+    "sizeKB": 3.7,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "823b8f7",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show 823b8f7^:\"components/java.png\" > \"restored-java.png\""
+  },
+  {
+    "path": "components/javascript-log.png",
+    "type": "image",
+    "width": 310,
+    "height": 330,
+    "sizeKB": 26.8,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/javascript-log.png\" > \"restored-javascript-log.png\""
+  },
+  {
+    "path": "components/link.jpg",
+    "type": "image",
+    "width": 360,
+    "height": 360,
+    "sizeKB": 10.1,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/link.jpg\" > \"restored-link.jpg\""
+  },
+  {
+    "path": "components/linked in logo.png",
+    "type": "image",
+    "width": 225,
+    "height": 225,
+    "sizeKB": 2.0,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "823b8f7",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show 823b8f7^:\"components/linked in logo.png\" > \"restored-linked in logo.png\""
+  },
+  {
+    "path": "components/proffile.jpg",
+    "type": "image",
+    "width": 1452,
+    "height": 1457,
+    "sizeKB": 125.4,
+    "status": "deleted",
+    "addedIn": "99352b3",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "no reference found in tracked text files at a4a0f60^, 99352b3, 4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/proffile.jpg\" > \"restored-proffile.jpg\"",
+    "note": "Identical bytes (blob 7dabcfb5) to the first version of components/Ashok.jpg added in 38534ae."
+  },
+  {
+    "path": "components/shopbop1.png",
+    "type": "image",
+    "width": 1920,
+    "height": 791,
+    "sizeKB": 238.3,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop1.png\" > \"restored-shopbop1.png\""
+  },
+  {
+    "path": "components/shopbop10.png",
+    "type": "image",
+    "width": 1920,
+    "height": 886,
+    "sizeKB": 214.0,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop10.png\" > \"restored-shopbop10.png\""
+  },
+  {
+    "path": "components/shopbop11.png",
+    "type": "image",
+    "width": 1920,
+    "height": 860,
+    "sizeKB": 230.5,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop11.png\" > \"restored-shopbop11.png\""
+  },
+  {
+    "path": "components/shopbop12.png",
+    "type": "image",
+    "width": 1920,
+    "height": 874,
+    "sizeKB": 230.8,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop12.png\" > \"restored-shopbop12.png\""
+  },
+  {
+    "path": "components/shopbop13.png",
+    "type": "image",
+    "width": 1920,
+    "height": 887,
+    "sizeKB": 243.6,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop13.png\" > \"restored-shopbop13.png\""
+  },
+  {
+    "path": "components/shopbop2.png",
+    "type": "image",
+    "width": 1920,
+    "height": 805,
+    "sizeKB": 226.8,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop2.png\" > \"restored-shopbop2.png\""
+  },
+  {
+    "path": "components/shopbop3.png",
+    "type": "image",
+    "width": 1920,
+    "height": 791,
+    "sizeKB": 915.5,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop3.png\" > \"restored-shopbop3.png\""
+  },
+  {
+    "path": "components/shopbop4.png",
+    "type": "image",
+    "width": 1920,
+    "height": 845,
+    "sizeKB": 1054.0,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop4.png\" > \"restored-shopbop4.png\""
+  },
+  {
+    "path": "components/shopbop5.png",
+    "type": "image",
+    "width": 1920,
+    "height": 883,
+    "sizeKB": 611.8,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop5.png\" > \"restored-shopbop5.png\""
+  },
+  {
+    "path": "components/shopbop6.png",
+    "type": "image",
+    "width": 1920,
+    "height": 884,
+    "sizeKB": 602.8,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop6.png\" > \"restored-shopbop6.png\""
+  },
+  {
+    "path": "components/shopbop7.png",
+    "type": "image",
+    "width": 1920,
+    "height": 881,
+    "sizeKB": 706.9,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop7.png\" > \"restored-shopbop7.png\""
+  },
+  {
+    "path": "components/shopbop8.png",
+    "type": "image",
+    "width": 1920,
+    "height": 878,
+    "sizeKB": 689.1,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop8.png\" > \"restored-shopbop8.png\""
+  },
+  {
+    "path": "components/shopbop9.png",
+    "type": "image",
+    "width": 1920,
+    "height": 866,
+    "sizeKB": 407.6,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/shopbop9.png\" > \"restored-shopbop9.png\""
+  },
+  {
+    "path": "components/springboot.jpg",
+    "type": "image",
+    "width": 141,
+    "height": 127,
+    "sizeKB": 2.2,
+    "status": "deleted",
+    "addedIn": "99352b3",
+    "removedIn": "823b8f7",
+    "usedIn": [
+      "index.html @4a67949",
+      "index.html @99352b3"
+    ],
+    "recoverCommand": "git show 823b8f7^:\"components/springboot.jpg\" > \"restored-springboot.jpg\""
+  },
+  {
+    "path": "components/sql logo.png",
+    "type": "image",
+    "width": 300,
+    "height": 295,
+    "sizeKB": 13.1,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "823b8f7",
+    "usedIn": [
+      "index.html @38534ae",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show 823b8f7^:\"components/sql logo.png\" > \"restored-sql logo.png\""
+  },
+  {
+    "path": "components/work.jpg",
+    "type": "image",
+    "width": 260,
+    "height": 260,
+    "sizeKB": 7.3,
+    "status": "deleted",
+    "addedIn": "2fb6171",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @2fb6171",
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"components/work.jpg\" > \"restored-work.jpg\""
+  },
+  {
+    "path": "images/RabbitMQ.png",
+    "type": "image",
+    "width": 259,
+    "height": 195,
+    "sizeKB": 1.2,
+    "status": "deleted",
+    "addedIn": "6728d9a",
+    "removedIn": "never merged into main/HEAD (exists only on: remotes/origin/2025-portfolio)",
+    "usedIn": [
+      "no reference found in tracked text files at 6728d9a, 4a67949"
+    ],
+    "recoverCommand": "git show 6728d9a:\"images/RabbitMQ.png\" > \"restored-RabbitMQ.png\"",
+    "note": "Never merged into main/HEAD; recoverable from the branch commit."
+  },
+  {
+    "path": "images/Redis.png",
+    "type": "image",
+    "width": 225,
+    "height": 225,
+    "sizeKB": 2.1,
+    "status": "deleted",
+    "addedIn": "6728d9a",
+    "removedIn": "never merged into main/HEAD (exists only on: remotes/origin/2025-portfolio)",
+    "usedIn": [
+      "no reference found in tracked text files at 6728d9a, 4a67949"
+    ],
+    "recoverCommand": "git show 6728d9a:\"images/Redis.png\" > \"restored-Redis.png\"",
+    "note": "Never merged into main/HEAD; recoverable from the branch commit."
+  },
+  {
+    "path": "images/css.0ce0f0a2b4c4aa34b64c40e5278af3d1.png",
+    "type": "image",
+    "width": 152,
+    "height": 174,
+    "sizeKB": 6.7,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/css.0ce0f0a2b4c4aa34b64c40e5278af3d1.png\" > \"restored-css.0ce0f0a2b4c4aa34b64c40e5278af3d1.png\""
+  },
+  {
+    "path": "images/fav.png",
+    "type": "image",
+    "width": 330,
+    "height": 330,
+    "sizeKB": 14.8,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/fav.png\" > \"restored-fav.png\""
+  },
+  {
+    "path": "images/git.3092b5991e8accb9e7c36817c048a8d5.png",
+    "type": "image",
+    "width": 200,
+    "height": 200,
+    "sizeKB": 14.8,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/git.3092b5991e8accb9e7c36817c048a8d5.png\" > \"restored-git.3092b5991e8accb9e7c36817c048a8d5.png\""
+  },
+  {
+    "path": "images/github-logo.d03ce87cf6b5a432c44f847eefec1204.png",
+    "type": "image",
+    "width": 230,
+    "height": 224,
+    "sizeKB": 6.7,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/github-logo.d03ce87cf6b5a432c44f847eefec1204.png\" > \"restored-github-logo.d03ce87cf6b5a432c44f847eefec1204.png\""
+  },
+  {
+    "path": "images/html.6aa56206be02cf6404844871df1d2da6.png",
+    "type": "image",
+    "width": 153,
+    "height": 174,
+    "sizeKB": 6.3,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/html.6aa56206be02cf6404844871df1d2da6.png\" > \"restored-html.6aa56206be02cf6404844871df1d2da6.png\""
+  },
+  {
+    "path": "images/java.png",
+    "type": "image",
+    "width": 225,
+    "height": 225,
+    "sizeKB": 3.7,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/java.png\" > \"restored-java.png\""
+  },
+  {
+    "path": "images/js.f8a28e905c78dadb79434b7ceebd52a0.png",
+    "type": "image",
+    "width": 149,
+    "height": 149,
+    "sizeKB": 5.4,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/js.f8a28e905c78dadb79434b7ceebd52a0.png\" > \"restored-js.f8a28e905c78dadb79434b7ceebd52a0.png\""
+  },
+  {
+    "path": "images/langchain-icon.png",
+    "type": "image",
+    "width": 225,
+    "height": 225,
+    "sizeKB": 2.6,
+    "status": "deleted",
+    "addedIn": "6728d9a",
+    "removedIn": "never merged into main/HEAD (exists only on: remotes/origin/2025-portfolio)",
+    "usedIn": [
+      "no reference found in tracked text files at 6728d9a, 4a67949"
+    ],
+    "recoverCommand": "git show 6728d9a:\"images/langchain-icon.png\" > \"restored-langchain-icon.png\"",
+    "note": "Never merged into main/HEAD; recoverable from the branch commit."
+  },
+  {
+    "path": "images/linked in logo.png",
+    "type": "image",
+    "width": 225,
+    "height": 225,
+    "sizeKB": 2.0,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "60bbb22",
+    "usedIn": [
+      "index.html @4a67949"
+    ],
+    "recoverCommand": "git show 60bbb22^:\"images/linked in logo.png\" > \"restored-linked in logo.png\""
+  },
+  {
+    "path": "images/linkedInlogo.png",
+    "type": "image",
+    "width": 225,
+    "height": 225,
+    "sizeKB": 2.0,
+    "status": "deleted",
+    "addedIn": "60bbb22",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/linkedInlogo.png\" > \"restored-linkedInlogo.png\""
+  },
+  {
+    "path": "images/mail.4f2db89278f9ad3abef627211b414574.png",
+    "type": "image",
+    "width": 940,
+    "height": 940,
+    "sizeKB": 72.6,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/mail.4f2db89278f9ad3abef627211b414574.png\" > \"restored-mail.4f2db89278f9ad3abef627211b414574.png\""
+  },
+  {
+    "path": "images/mongo.41ae1969f341d30268a13d57846efcc6.png",
+    "type": "image",
+    "width": 650,
+    "height": 650,
+    "sizeKB": 51.2,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/mongo.41ae1969f341d30268a13d57846efcc6.png\" > \"restored-mongo.41ae1969f341d30268a13d57846efcc6.png\""
+  },
+  {
+    "path": "images/node.94a06c4b9dd29e984501e6407e77a918.png",
+    "type": "image",
+    "width": 156,
+    "height": 177,
+    "sizeKB": 6.0,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/node.94a06c4b9dd29e984501e6407e77a918.png\" > \"restored-node.94a06c4b9dd29e984501e6407e77a918.png\""
+  },
+  {
+    "path": "images/react.cb15bfce2a9004ce61c5f79f805b067b.png",
+    "type": "image",
+    "width": 152,
+    "height": 139,
+    "sizeKB": 14.5,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/react.cb15bfce2a9004ce61c5f79f805b067b.png\" > \"restored-react.cb15bfce2a9004ce61c5f79f805b067b.png\""
+  },
+  {
+    "path": "images/springboot.jpg",
+    "type": "image",
+    "width": 141,
+    "height": 127,
+    "sizeKB": 2.2,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/springboot.jpg\" > \"restored-springboot.jpg\""
+  },
+  {
+    "path": "images/sql logo.png",
+    "type": "image",
+    "width": 300,
+    "height": 295,
+    "sizeKB": 13.1,
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [
+      "index.html @a4a0f60^"
+    ],
+    "recoverCommand": "git show a4a0f60^:\"images/sql logo.png\" > \"restored-sql logo.png\""
+  },
+  {
+    "path": "public/Anumula_Ashok_Resume.pdf",
+    "type": "document",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": 55.3,
+    "status": "deleted",
+    "addedIn": "d2c029f",
+    "removedIn": "541be25",
+    "usedIn": [
+      "content/profile.ts @d2c029f"
+    ],
+    "recoverCommand": "git show 541be25^:\"public/Anumula_Ashok_Resume.pdf\" > \"restored-Anumula_Ashok_Resume.pdf\"",
+    "note": "Replaced by Google Drive links in 541be25."
+  },
+  {
+    "path": "public/file.svg",
+    "type": "image",
+    "width": 16,
+    "height": 16,
+    "sizeKB": 0.4,
+    "status": "deleted",
+    "addedIn": "a4a0f60",
+    "removedIn": "d2c029f",
+    "usedIn": [
+      "no reference found in tracked text files at d2c029f^, a4a0f60, 4a67949"
+    ],
+    "recoverCommand": "git show d2c029f^:\"public/file.svg\" > \"restored-file.svg\"",
+    "note": "create-next-app boilerplate icon; dimensions from SVG viewBox; unreferenced while it existed."
+  },
+  {
+    "path": "public/globe.svg",
+    "type": "image",
+    "width": 16,
+    "height": 16,
+    "sizeKB": 1.0,
+    "status": "deleted",
+    "addedIn": "a4a0f60",
+    "removedIn": "d2c029f",
+    "usedIn": [
+      "no reference found in tracked text files at d2c029f^, a4a0f60, 4a67949"
+    ],
+    "recoverCommand": "git show d2c029f^:\"public/globe.svg\" > \"restored-globe.svg\"",
+    "note": "create-next-app boilerplate icon; dimensions from SVG viewBox; unreferenced while it existed."
+  },
+  {
+    "path": "public/hero/portrait.jpg",
+    "type": "image",
+    "width": 601,
+    "height": 900,
+    "sizeKB": 54.5,
+    "status": "deleted",
+    "addedIn": "f1731c9",
+    "removedIn": "never merged into main/HEAD (exists only on: remotes/origin/feature/hero-portrait-resume-updates)",
+    "usedIn": [
+      "lib/heroPortrait.ts @f1731c9"
+    ],
+    "recoverCommand": "git show f1731c9:\"public/hero/portrait.jpg\" > \"restored-portrait.jpg\"",
+    "note": "Never merged into main/HEAD; recoverable from the branch commit."
+  },
+  {
+    "path": "public/hero/portrait.png",
+    "type": "image",
+    "width": 534,
+    "height": 800,
+    "sizeKB": 362.0,
+    "status": "deleted",
+    "addedIn": "f1731c9",
+    "removedIn": "never merged into main/HEAD (exists only on: remotes/origin/feature/hero-portrait-resume-updates)",
+    "usedIn": [
+      "lib/heroPortrait.ts @f1731c9"
+    ],
+    "recoverCommand": "git show f1731c9:\"public/hero/portrait.png\" > \"restored-portrait.png\"",
+    "note": "Never merged into main/HEAD; recoverable from the branch commit."
+  },
+  {
+    "path": "public/next.svg",
+    "type": "image",
+    "width": 394,
+    "height": 80,
+    "sizeKB": 1.3,
+    "status": "deleted",
+    "addedIn": "a4a0f60",
+    "removedIn": "d2c029f",
+    "usedIn": [
+      "no reference found in tracked text files at d2c029f^, a4a0f60, 4a67949"
+    ],
+    "recoverCommand": "git show d2c029f^:\"public/next.svg\" > \"restored-next.svg\"",
+    "note": "create-next-app boilerplate icon; dimensions from SVG viewBox; unreferenced while it existed."
+  },
+  {
+    "path": "public/og-image.png",
+    "type": "image",
+    "width": 1200,
+    "height": 630,
+    "sizeKB": 80.8,
+    "status": "current",
+    "addedIn": "5038a08",
+    "removedIn": null,
+    "usedIn": [
+      "content/profile.ts (site.ogImage.path)",
+      "core/seo/index.ts (openGraph/twitter/JSON-LD image)"
+    ],
+    "recoverCommand": null
+  },
+  {
+    "path": "public/profile.jpg",
+    "type": "image",
+    "width": 480,
+    "height": 480,
+    "sizeKB": 66.8,
+    "status": "deleted",
+    "addedIn": "4b91813",
+    "removedIn": "d185c1c",
+    "usedIn": [
+      "components/sections/HeroSection.tsx @d185c1c^"
+    ],
+    "recoverCommand": "git show d185c1c^:\"public/profile.jpg\" > \"restored-profile.jpg\"",
+    "note": "Recover command gives the 480x480 re-encode from d2c029f. The original 1080x1080 upload is the separate '(earlier version @4b91813)' entry."
+  },
+  {
+    "path": "public/resume.pdf",
+    "type": "document",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": 0.0,
+    "status": "deleted",
+    "addedIn": "c189057",
+    "removedIn": "never merged into main/HEAD (exists only on: remotes/origin/jules/feat/enhanced-native-download-js1-c1608598-a98f-4b22-b335-48a36e3d366c)",
+    "usedIn": [
+      "components/sections/ContactSection.tsx @c189057",
+      "components/sections/HeroSection.tsx @c189057"
+    ],
+    "recoverCommand": "git show c189057:\"public/resume.pdf\" > \"restored-resume.pdf\"",
+    "note": "17-byte placeholder containing the text 'Mock PDF Content'; not a real resume."
+  },
+  {
+    "path": "public/vercel.svg",
+    "type": "image",
+    "width": 1155,
+    "height": 1000,
+    "sizeKB": 0.1,
+    "status": "deleted",
+    "addedIn": "a4a0f60",
+    "removedIn": "d2c029f",
+    "usedIn": [
+      "no reference found in tracked text files at d2c029f^, a4a0f60, 4a67949"
+    ],
+    "recoverCommand": "git show d2c029f^:\"public/vercel.svg\" > \"restored-vercel.svg\"",
+    "note": "create-next-app boilerplate icon; dimensions from SVG viewBox; unreferenced while it existed."
+  },
+  {
+    "path": "public/window.svg",
+    "type": "image",
+    "width": 16,
+    "height": 16,
+    "sizeKB": 0.4,
+    "status": "deleted",
+    "addedIn": "a4a0f60",
+    "removedIn": "d2c029f",
+    "usedIn": [
+      "no reference found in tracked text files at d2c029f^, a4a0f60, 4a67949"
+    ],
+    "recoverCommand": "git show d2c029f^:\"public/window.svg\" > \"restored-window.svg\"",
+    "note": "create-next-app boilerplate icon; dimensions from SVG viewBox; unreferenced while it existed."
+  },
+  {
+    "path": "public/profile.jpg (earlier version @4b91813)",
+    "type": "image",
+    "width": 1080,
+    "height": 1080,
+    "sizeKB": 1190.0,
+    "status": "deleted",
+    "addedIn": "4b91813",
+    "removedIn": "d2c029f (overwritten in place)",
+    "usedIn": [
+      "components/sections/HeroSection.tsx"
+    ],
+    "recoverCommand": "git show 4b91813:\"public/profile.jpg\" > \"restored-profile.jpg\"",
+    "note": "Original upload of the hero photo; overwritten in d2c029f by a 480x480 re-encode"
+  },
+  {
+    "path": "components/Ashok.jpg (earlier version @38534ae)",
+    "type": "image",
+    "width": 1452,
+    "height": 1457,
+    "sizeKB": 125.4,
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "99352b3 (overwritten in place)",
+    "usedIn": [
+      "index.html"
+    ],
+    "recoverCommand": "git show 38534ae:\"components/Ashok.jpg\" > \"restored-Ashok.jpg\"",
+    "note": "First version of Ashok.jpg (outdoor, blurred street background); replaced in 99352b3 by the 1080x1080 sage-background version Same blob as components/proffile.jpg."
+  },
+  {
+    "path": "/t/field-dark.svg (generated)",
+    "type": "image",
+    "width": 1600,
+    "height": 1000,
+    "sizeKB": "unknown",
+    "status": "current",
+    "addedIn": "813fe34 (as app/field-dark.svg route); 559e374 moved to app/t/[asset]",
+    "removedIn": null,
+    "usedIn": [
+      "templates/cinematic/index.ts (assets)",
+      "templates/cinematic/field.ts (posterSvg)",
+      "templates/cinematic/styles.css (.field-poster)"
+    ],
+    "recoverCommand": null,
+    "note": "Built at export time by app/t/[asset]/route.ts; not a file in the repo. sizeKB unknown without a build."
+  },
+  {
+    "path": "/t/field-light.svg (generated)",
+    "type": "image",
+    "width": 1600,
+    "height": 1000,
+    "sizeKB": "unknown",
+    "status": "current",
+    "addedIn": "813fe34",
+    "removedIn": null,
+    "usedIn": [
+      "templates/cinematic/index.ts (assets)",
+      "templates/cinematic/styles.css (:root[data-theme=light] .field-poster)"
+    ],
+    "recoverCommand": null,
+    "note": "Generated; see field-dark.svg."
+  },
+  {
+    "path": "next/font/google: Inter Tight",
+    "type": "font",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": "unknown",
+    "status": "current",
+    "addedIn": "d185c1c",
+    "removedIn": null,
+    "usedIn": [
+      "templates/cinematic/fonts.ts"
+    ],
+    "recoverCommand": null,
+    "note": "Weights 500,600. Self-hosted woff2 generated by next/font at build; no font files in the repo."
+  },
+  {
+    "path": "next/font/google: Inter",
+    "type": "font",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": "unknown",
+    "status": "current",
+    "addedIn": "d185c1c",
+    "removedIn": null,
+    "usedIn": [
+      "templates/cinematic/fonts.ts",
+      "templates/signal/fonts.ts"
+    ],
+    "recoverCommand": null,
+    "note": "Weights 400,500,600. Self-hosted woff2 generated by next/font at build; no font files in the repo."
+  },
+  {
+    "path": "next/font/google: JetBrains Mono",
+    "type": "font",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": "unknown",
+    "status": "current",
+    "addedIn": "d185c1c",
+    "removedIn": null,
+    "usedIn": [
+      "templates/cinematic/fonts.ts",
+      "templates/signal/fonts.ts"
+    ],
+    "recoverCommand": null,
+    "note": "Weights 400 (cinematic) / 400,500 (signal). Self-hosted woff2 generated by next/font at build; no font files in the repo."
+  },
+  {
+    "path": "next/font/google: Instrument Serif",
+    "type": "font",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": "unknown",
+    "status": "current",
+    "addedIn": "d185c1c",
+    "removedIn": null,
+    "usedIn": [
+      "templates/cinematic/fonts.ts"
+    ],
+    "recoverCommand": null,
+    "note": "Weights 400 italic. Self-hosted woff2 generated by next/font at build; no font files in the repo."
+  },
+  {
+    "path": "next/font/google: Plus Jakarta Sans",
+    "type": "font",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": "unknown",
+    "status": "current",
+    "addedIn": "0d4c874",
+    "removedIn": null,
+    "usedIn": [
+      "templates/signal/fonts.ts"
+    ],
+    "recoverCommand": null,
+    "note": "Weights 600,700. Self-hosted woff2 generated by next/font at build; no font files in the repo."
+  },
+  {
+    "path": "Fraunces + IBM Plex Mono (next/font)",
+    "type": "font",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": "unknown",
+    "status": "deleted",
+    "addedIn": "d2c029f",
+    "removedIn": "d185c1c",
+    "usedIn": [],
+    "recoverCommand": null,
+    "note": "Loaded from a package or CDN, never committed as a file; nothing to restore."
+  },
+  {
+    "path": "@fontsource/inter + @fontsource/space-grotesk (npm)",
+    "type": "font",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": "unknown",
+    "status": "deleted",
+    "addedIn": "a4a0f60",
+    "removedIn": "d2c029f",
+    "usedIn": [],
+    "recoverCommand": null,
+    "note": "Loaded from a package or CDN, never committed as a file; nothing to restore."
+  },
+  {
+    "path": "Google Fonts CDN: Montserrat, Raleway",
+    "type": "font",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": "unknown",
+    "status": "deleted",
+    "addedIn": "823b8f7",
+    "removedIn": "a4a0f60",
+    "usedIn": [],
+    "recoverCommand": null,
+    "note": "Loaded from a package or CDN, never committed as a file; nothing to restore."
+  },
+  {
+    "path": "Google Fonts CDN: Bebas Neue, Secular One",
+    "type": "font",
+    "width": "unknown",
+    "height": "unknown",
+    "sizeKB": "unknown",
+    "status": "deleted",
+    "addedIn": "38534ae",
+    "removedIn": "823b8f7",
+    "usedIn": [],
+    "recoverCommand": null,
+    "note": "Loaded from a package or CDN, never committed as a file; nothing to restore."
+  }
+]
