@@ -137,9 +137,28 @@ export type OtherProject = {
   tags: string[];
   liveUrl?: string;
   note?: string;
+  image?: { src: string; alt: string };
 };
 
 export const otherProjects: OtherProject[] = [
+  {
+    title: "CareDesk: Hospital OS SaaS",
+    description:
+      "Solo-built multi-tenant SaaS for private hospitals: OP token queue, family-linked patient records, billing with Razorpay, Cashfree, Stripe and UPI, lab workflow with a live waiting-room screen, and Telugu/English WhatsApp alerts. Every hospital gets its own booking website on its own domain that feeds reception's queue live. Owners invite staff by email with role-based access. Shipped with Docker on my own VPS through GitHub Actions CI/CD, with Render as a standby.",
+    tags: ["Next.js 15", "TypeScript", "Supabase Auth", "PostgreSQL RLS", "Drizzle ORM", "Razorpay · Cashfree · Stripe", "WhatsApp", "Vitest", "Playwright", "Docker", "GitHub Actions"],
+    liveUrl: "https://smartaischools.com",
+    note: "Live product. The app itself is at app.smartaischools.com.",
+    image: { src: "/projects/caredesk.jpg", alt: "CareDesk marketing page with the OP queue screen" },
+  },
+  {
+    title: "PropPilot: Buyer-Intent CRM for Real-Estate Agents",
+    description:
+      "Solo-built SaaS for real-estate agents. Agents share one property link on WhatsApp; buyers explore photos, 360° room tours and floor plans and ask an AI assistant questions, while PropPilot scores each buyer Hot, Warm or Cold from what they actually did, explains why, and drafts the next WhatsApp message for the agent to approve. Includes site-visit booking with reminders, a credit wallet, Gemini-powered RAG over property details, Google sign-in and privacy-first buyer tracking.",
+    tags: ["FastAPI", "Python", "PostgreSQL", "pgvector", "Redis", "Celery", "Next.js", "Gemini AI", "RAG", "Google OAuth", "Docker", "Caddy", "GitHub Actions"],
+    liveUrl: "https://proppilot.smartaischools.com",
+    note: "Live product with free sign-up.",
+    image: { src: "/projects/proppilot.jpg", alt: "PropPilot home page with a buyer turning Hot and the suggested next step" },
+  },
   {
     title: "Youth Management (People's Youth)",
     description:
@@ -147,6 +166,7 @@ export const otherProjects: OtherProject[] = [
     tags: ["Next.js", "NextAuth", "Prisma", "PostgreSQL", "Upstash Redis"],
     liveUrl: "https://youthmanagment.com",
     note: "Used by live groups — 350+ payments and 20 loans tracked.",
+    image: { src: "/projects/youth-management.jpg", alt: "Youth Management homepage for group savings and loans" },
   },
   {
     title: "AI Agent Platform",

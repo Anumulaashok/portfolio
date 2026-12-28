@@ -91,6 +91,15 @@ export function SelectedWorkSection() {
                 project.title
               )}
             </h4>
+            {project.image && (
+              <img
+                src={project.image.src}
+                alt={project.image.alt}
+                loading="lazy"
+                decoding="async"
+                className="mt-5 h-auto w-full rounded-block border border-line"
+              />
+            )}
             <p className="prose-measure mt-3 text-[15px] text-muted">{project.description}</p>
             {project.note && <p className="mt-3 text-[14px] text-ink">{project.note}</p>}
             <TagList tags={project.tags} className="mt-4" />
