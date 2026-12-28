@@ -78,9 +78,12 @@ export function CaseStudyTemplate({ study, next }: { study: CaseStudy; next: Cas
         <Block title="Stack">
           <TagList tags={study.stack} />
         </Block>
-        <Block title="What I'd do next">
-          <p>{study.nextSteps}</p>
-        </Block>
+        {/* a placeholder still waiting for Ashok's words is never shown on the live site */}
+        {study.nextSteps.trim() && !study.nextSteps.startsWith("TODO") && (
+          <Block title="What I'd do next">
+            <p>{study.nextSteps}</p>
+          </Block>
+        )}
       </div>
 
       <nav aria-label="Next case study" className="mt-24 border-t border-line pt-10">
